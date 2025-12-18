@@ -19,10 +19,11 @@ import 'react-quill/dist/quill.snow.css';
 import 'slick-carousel/slick/slick-theme.css';
 import 'slick-carousel/slick/slick.css';
 
-// lazy image
+// lazy images
 import 'react-lazy-load-image-component/src/effects/blur.css';
 
 // ----------------------------------------------------------------------
+import { Analytics } from '@vercel/analytics/react';
 
 import { CacheProvider, EmotionCache } from '@emotion/react';
 // next
@@ -82,7 +83,7 @@ export default function MyApp(props: MyAppProps) {
       <Head>
         <meta name="viewport" content="initial-scale=1, width=device-width" />
       </Head>
-
+      <Analytics />
       <AuthProvider>
         <ReduxProvider store={store}>
           <LocalizationProvider dateAdapter={AdapterDateFns}>
@@ -97,8 +98,8 @@ export default function MyApp(props: MyAppProps) {
                         {getLayout(<Component {...pageProps} />)}
 
                         <TawkMessengerReact
-                          propertyId="645e1dc0ad80445890ec91d2"
-                          widgetId="1h07q8emq"
+                          propertyId="6748527c4304e3196ae9d357"
+                          widgetId="1idp84ec3"
                         />
                       </SnackbarProvider>
                     </ThemeLocalization>
@@ -112,3 +113,5 @@ export default function MyApp(props: MyAppProps) {
     </CacheProvider>
   );
 }
+// propertyId = '645e1dc0ad80445890ec91d2';
+// widgetId = '1h07q8emq';

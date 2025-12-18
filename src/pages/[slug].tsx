@@ -148,6 +148,7 @@ const Page = () => {
     <>
       <Head>
         <title> {business?.name} | THRIVE</title>
+        
       </Head>
 
       <Box

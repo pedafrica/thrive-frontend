@@ -46,6 +46,7 @@
     "@react-pdf/renderer": "^3.1.5",
     "@reduxjs/toolkit": "^1.9.2",
     "@tawk.to/tawk-messenger-react": "^2.0.1",
+    "@vercel/analytics": "^1.6.1",
     "amazon-cognito-identity-js": "^6.1.2",
     "apexcharts": "^3.37.0",
     "autosuggest-highlight": "^3.3.4",

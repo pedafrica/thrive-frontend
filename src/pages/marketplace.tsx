@@ -109,7 +109,7 @@ export default function HomePage() {
             xl: 'repeat(4, 1fr)',
           }}
         >
-          {businesses.records.map((business) => (
+          {businesses?.records?.map((business) => (
             <BusinesCard key={business.id} business={business} />
           ))}
         </Box>
