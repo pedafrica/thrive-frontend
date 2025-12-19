@@ -81,14 +81,14 @@ export default function UserProfilePage() {
 
                   <Grid>
                     <CopyToClipboard
-                      text="Enterprise Hubs, 16a Trinity Avenue, Victoria Island Lagos"
+                      text="THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos"
                       onCopy={() => enqueueSnackbar('Office Address Copied')}
                     >
                       <Button
                         endIcon={<Iconify icon="material-symbols:content-copy-outline-rounded" />}
                         variant="outlined"
                       >
-                        Enterprise Hubs, 16a Trinity Avenue, Victoria Island Lagos.
+                        THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.
                       </Button>
                     </CopyToClipboard>
                   </Grid>

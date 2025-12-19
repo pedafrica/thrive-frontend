@@ -1,6 +1,6 @@
 // next
 // @mui
-import { Box, Button, Grid, Paper, Typography, useMediaQuery } from '@mui/material';
+import { Box, Button, Grid, Paper, Typography, useMediaQuery, useTheme } from '@mui/material';
 // layouts
 import { Container, Stack } from '@mui/system';
 import Iconify from 'src/components/iconify/Iconify';
@@ -12,6 +12,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ads, ads_mobile } from 'src/assets/images';
 import MainLayout from '../layouts/main';
+import { banner1, banner2, banner3, banner4 } from 'src/assets/images';
+import Carousel, { CarouselDots } from 'src/components/carousel';
+import { useState } from 'react';
 
 // ----------------------------------------------------------------------
 
@@ -24,7 +27,28 @@ HomePage.getLayout = (page: React.ReactElement) => (
 // ----------------------------------------------------------------------
 
 export default function HomePage() {
+  const theme = useTheme();
+  const [watch, setWatch] = useState(false);
   const lessThan600 = useMediaQuery('(min-width:800px)');
+
+  const carouselSettings = {
+    speed: 1500,
+    dots: true,
+    arrows: false,
+    autoplay: true,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    rtl: theme.direction === 'rtl',
+    ...CarouselDots({
+      sx: {
+        right: 0,
+        left: 0,
+        bottom: 24,
+        position: { sm: 'absolute' },
+      },
+    }),
+  };
+
   return (
     <Box
       sx={{
@@ -76,21 +100,36 @@ export default function HomePage() {
         {/* -------------- Advert -------------- */}
         <Stack
           sx={{
-            // height: 400,
-            // border: 5,
-            // borderColor: 'primary.main',
             justifyContent: 'center',
             alignItems: 'center',
             my: 4,
+            gap: 3,
           }}
         >
-          {/* <Typography variant="h2">YOUR ADVERT APPEARS HERE</Typography> */}
-          <Image
+          <Box sx={{ width: '100%', maxWidth: 900 }}>
+            <Carousel {...carouselSettings}>
+              {[banner3, banner1, banner2, banner4, lessThan600 ? ads : ads_mobile].map((item, i) => (
+                <Box
+                  key={i}
+                  sx={{
+                    position: 'relative',
+                    borderRadius: 1,
+                    overflow: 'hidden',
+                    width: '100%',
+                    height: 500,
+                  }}
+                >
+                  <Image alt="THRIVE Banner" src={item} fill style={{ objectFit: 'cover' }} />
+                </Box>
+              ))}
+            </Carousel>
+          </Box>
+          {/* <Image
             alt="Advertisment"
             src={lessThan600 ? ads : ads_mobile}
             width={lessThan600 ? 800 : 500}
             height={lessThan600 ? 600 : 350}
-          />
+          /> */}
         </Stack>
         {/* <Grid item md={6}>
           <Image alt="Advertisment" src={ads} />

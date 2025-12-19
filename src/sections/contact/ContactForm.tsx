@@ -111,13 +111,13 @@ export default function ContactForm() {
             Contact Us
           </Typography>
           <Typography color="inherit" variant="body2">
-            support@thrivebizng.com
+            support@thrivebiz.africa
           </Typography>
           <Typography color="inherit" variant="body2">
-            +2349066189699, +2349067325337
+            +2349067325337
           </Typography>
           <Typography color="inherit" variant="body2">
-            THRIVE – Enterprise Hubs, 16a Trinity Avenue, Off Ligali Ayorinde, Victoria Island.
+            THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.
           </Typography>
         </Stack>
       </Stack>

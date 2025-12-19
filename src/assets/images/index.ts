@@ -65,6 +65,12 @@ export { default as gopa } from './sponsors/gopa.png';
 export { default as giz } from './sponsors/giz.png';
 
 // Partner Images
+export { default as sterling } from './sponsors/sterling.png';
+export { default as nysc } from './sponsors/nysc.png';
+export { default as edc } from './sponsors/edc.png';
+export { default as kano } from './sponsors/kano.png';
+export { default as jigawa } from './sponsors/jigawa.png';
+export { default as kaduna } from './sponsors/kaduna.png';
 export { default as smedan } from './sponsors/smedan.jpg';
 export { default as connect } from './sponsors/connect.png';
 export { default as enterprise } from './sponsors/enterprise.webp';

@@ -19,12 +19,18 @@ import {
   africa,
   connect,
   curves,
+  edc,
   enterprise,
   impact,
+  jigawa,
+  kaduna,
+  kano,
   naccima,
   nassarawa,
+  nysc,
   pedestal,
   smedan,
+  sterling,
   taj,
 } from 'src/assets/images';
 import { varFade } from 'src/components/animate';
@@ -43,11 +49,11 @@ const LINKS = [
   {
     headline: 'Contact Us',
     children: [
-      { name: 'support@thrivebizng.com', href: 'mailto:support@thrivebizng.com' },
-      { name: '+2349066189699', href: 'tel:+2349066189699' },
+      { name: 'support@thrivebiz.africa', href: 'mailto:support@thrivebiz.africa' },
+      // { name: '+2349066189699', href: 'tel:+2349066189699' },
       { name: '+2349067325337', href: 'tel:+2349067325337' },
       {
-        name: 'THRIVE – Enterprise Hubs, 16a Trinity Avenue, Off Ligali Ayorinde, Victoria Island.',
+        name: 'THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.',
         href: PATH_PAGE.faqs,
       },
     ],
@@ -72,16 +78,23 @@ const LINKS = [
   },
 ];
 
-const sponsors = [
-  { href: 'https://smedan.gov.ng/', img: smedan },
-  { href: 'https://connectnigeria.com/', img: connect },
-  { href: 'https://www.impactpointe.com/', img: impact },
-  { href: 'https://nasmfbank.com/', img: nassarawa },
-  { href: 'https://tajbank.com/', img: taj },
-  { href: 'https://africafranchise.org/', img: africa },
-  { href: 'https://naccima.com/', img: naccima },
-  { href: 'https://curvesng.com/', img: curves },
-];
+const sponsors = {
+  main: [
+    { href: 'https://sterling.ng/bank', img: sterling },
+    { href: 'https://www.nysc.gov.ng/', img: nysc },
+    { href: 'https://www.edc.edu.ng/', img: edc },
+    { href: 'https://smedan.gov.ng/', img: smedan },
+    { href: 'https://africafranchise.org/', img: africa },
+    { href: 'https://naccima.com/', img: naccima },
+    { href: 'https://curvesng.com/', img: curves },
+    { href: 'https://nasmfbank.com/', img: nassarawa },
+  ],
+  states: [
+    { href: 'https://www.kanostate.gov.ng/', img: kano },
+    { href: 'https://kdsg.gov.ng/', img: kaduna },
+    { href: 'https://www.jigawastate.gov.ng/', img: jigawa },
+  ],
+};
 
 export const _socials = [
   {
@@ -163,29 +176,50 @@ export default function Footer() {
               Our Project Partners
             </Typography>
           </m.div>
-          <Grid container spacing={4} justifyContent="center">
-            {sponsors.map((_, i) => (
+          {/* Main Sponsors */}
+          <Grid container spacing={4} justifyContent="center" mt={4}>
+            {sponsors.main.map((item, i) => (
               <Grid
-                key={_.href}
+                key={item.href}
                 item
                 xl={i === 0 ? 3 : 2}
                 md={i === 0 ? 4 : 3}
                 sm={i === 0 ? 6 : 4}
                 xs={6}
               >
-                <Link href={_.href} target="_blank">
+                <Link href={item.href} target="_blank">
                   <Image
                     alt="Logo"
                     style={{ objectFit: 'contain', width: 'auto' }}
-                    height={250}
-                    width={500}
-                    src={_.img.src}
+                    height={100}
+                    width={100}
+                    src={item.img.src}
                   />
                 </Link>
               </Grid>
             ))}
           </Grid>
-          <Typography variant="h4" textAlign="center" my={4}>
+
+          {/* State Governments */}
+          <Typography variant="h3" textAlign="center" mt={4}>
+              State Partners
+            </Typography>
+          <Grid container spacing={4} justifyContent="center" mt={4}>
+            {sponsors.states.map((item) => (
+              <Grid key={item.href} item xl={2} md={3} sm={4} xs={6}>
+                <Link href={item.href} target="_blank">
+                  <Image
+                    alt="Logo"
+                    style={{ objectFit: 'contain', width: 'auto', alignItems: 'center'}}
+                    height={100}
+                    width={100}
+                    src={item.img.src}
+                  />
+                </Link>
+              </Grid>
+            ))}
+          </Grid>
+          <Typography variant="h4" textAlign="center" pt={4} my={4}>
             Brought to you by
           </Typography>
 

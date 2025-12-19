@@ -15,7 +15,7 @@ We are looking to expand the economic contribution of growing businesses by prov
   },
   {
     titile: 'Are there any fees associated with registering as a user on your platform?',
-    ans: `Yes, there is a monthly and annual subscription fee of ₦2,000 and ₦19,200 respectively. 
+    ans: `Yes, there is a monthly and annual subscription fee of ₦3,000 and a discounted price of ₦25,000 respectively. 
 
 How can I prevent forgetting my passwords in the future? 
 It is necessary to always write down your password, and it must be kept in a safe place.
@@ -94,7 +94,7 @@ Click on the user account settings by the top right corner to update your user p
   },
   {
     titile: 'How do I access the web application?',
-    ans: `To access the web application, open a web browser (such as Google Chrome, Mozilla Firefox, or Safari) and enter the URL (www.THRIVEbizng.com).
+    ans: `To access the web application, open a web browser (such as Google Chrome, Mozilla Firefox, or Safari) and enter the URL (www.thrivebiz.africa).
 `,
   },
   {

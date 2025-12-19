@@ -27,7 +27,7 @@ export default function UserSuspended() {
         <AppWelcome
           sx={{ bgcolor: 'warning.lighter', color: 'grey.800', pt: 2 }}
           title={`Hi, ${user?.fullName}`}
-          description="Your Account has been suspended. Kindly reach out to our support team via support@thrivebizng.com for more info."
+          description="Your Account has been suspended. Kindly reach out to our support team via support@thrivebiz.africa for more info."
           img={
             <Avatar sx={{ bgcolor: '#fff', width: 100, height: 100, margin: 4 }}>
               <Iconify

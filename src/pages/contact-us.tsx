@@ -42,8 +42,8 @@ export default function HomePage() {
               {
                 latlng: [6.4245331402598085, 3.4537281017776857],
                 address:
-                  ' THRIVE – Enterprise Hubs, 16a Trinity Avenue, Off Ligali Ayorinde, Victoria Island.',
-                phoneNumber: '+2349066189699',
+                  ' THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.',
+                phoneNumber: '+2349067325337',
               },
             ]}
           />

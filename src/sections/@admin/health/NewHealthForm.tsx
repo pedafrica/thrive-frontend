@@ -128,7 +128,7 @@ export default function NewHealthForm({ categories }: { categories: any[] }) {
               <RHFTextField
                 name="url"
                 label="Provider Website"
-                placeholder="https://www.thrivebizng.com/"
+                placeholder="https://www.thrivebiz.africa/"
               />
 
               <Stack spacing={1}>
