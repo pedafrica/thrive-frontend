@@ -30,7 +30,7 @@ export { default as ad1 } from './landing/ad1.png';
 export { default as ad2 } from './landing/ad2.png';
 export { default as ad3 } from './landing/ad3.png';
 export { default as ad4 } from './landing/ad4.png';
-export { default as ad5 } from './landing/ad5.png';
+export { default as ad5 } from './landing/ad5.jpg';
 export { default as sa_2 } from './sa_2.jpg';
 export { default as redLady } from './landing/3d700b6b0f22b83e8a4cff36631875fd.jpg';
 export { default as ijabLady } from './landing/03f49be7a585a3f588ac5e33ae1cf2d5.jpg';
