@@ -12,7 +12,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ads, ads_mobile } from 'src/assets/images';
 import MainLayout from '../layouts/main';
-import { banner1, banner2, banner3, banner4 } from 'src/assets/images';
+import { ad1, ad2, ad3, ad4, ad5 } from 'src/assets/images';
 import Carousel, { CarouselDots } from 'src/components/carousel';
 import { useState } from 'react';
 
@@ -108,7 +108,7 @@ export default function HomePage() {
         >
           <Box sx={{ width: '100%', maxWidth: 900 }}>
             <Carousel {...carouselSettings}>
-              {[banner3, banner1, banner2, banner4, lessThan600 ? ads : ads_mobile].map((item, i) => (
+              {[ad1, ad2, ad3, ad4, ad5].map((item, i) => (
                 <Box
                   key={i}
                   sx={{
@@ -119,7 +119,7 @@ export default function HomePage() {
                     height: 500,
                   }}
                 >
-                  <Image alt="THRIVE Banner" src={item} fill style={{ objectFit: 'cover' }} />
+                  <Image alt="THRIVE Banner" src={item} fill style={{ objectFit: 'contain' }} />
                 </Box>
               ))}
             </Carousel>
@@ -141,7 +141,7 @@ export default function HomePage() {
         <Container sx={{ py: 6 }}>
           <Stack spacing={6}>
             <Typography variant="h2" textAlign="center">
-              Special Announcement
+              What's New?
             </Typography>
 
             <Announcement posts={sa.posts} />

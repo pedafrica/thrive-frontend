@@ -16,25 +16,21 @@ const Announcement = ({ posts }: Props) => {
 
   const carouselRef = useRef<Carousel | null>(null);
 
+  const slidesCount = posts.length;
+
   const carouselSettings = {
-    // dots: false,
     arrows: false,
     dots: true,
-    slidesToShow: 3,
+    slidesToShow: Math.min(3, slidesCount),
     slidesToScroll: 1,
-    rtl: Boolean(theme.direction === 'rtl'),
-    ...CarouselDots({
-      // sx: {
-      //   right: 24,
-      //   bottom: 24,
-      //   position: 'absolute',
-      // },
-    }),
+    infinite: slidesCount > 3,
+    rtl: theme.direction === 'rtl',
+    ...CarouselDots(),
     responsive: [
       {
         breakpoint: theme.breakpoints.values.md,
         settings: {
-          slidesToShow: 2,
+          slidesToShow: Math.min(2, slidesCount),
         },
       },
       {
@@ -66,8 +62,8 @@ const Announcement = ({ posts }: Props) => {
 
       <Grid item xs={12} md={10}>
         <Carousel ref={carouselRef} {...carouselSettings}>
-          {posts.map((item, i) => (
-            <Box p={1} key={i}>
+          {posts.map((item) => (
+            <Box p={1} key={item.id}>
               <BlogPostCard post={item} />
             </Box>
           ))}

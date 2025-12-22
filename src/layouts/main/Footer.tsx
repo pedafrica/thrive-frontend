@@ -53,7 +53,7 @@ const LINKS = [
       // { name: '+2349066189699', href: 'tel:+2349066189699' },
       { name: '+2349067325337', href: 'tel:+2349067325337' },
       {
-        name: 'THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.',
+        name: 'THRIVE - B14, OceanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.',
         href: PATH_PAGE.faqs,
       },
     ],
@@ -191,8 +191,8 @@ export default function Footer() {
                   <Image
                     alt="Logo"
                     style={{ objectFit: 'contain', width: 'auto' }}
-                    height={100}
-                    width={100}
+                    height={150}
+                    width={150}
                     src={item.img.src}
                   />
                 </Link>
@@ -211,8 +211,8 @@ export default function Footer() {
                   <Image
                     alt="Logo"
                     style={{ objectFit: 'contain', width: 'auto', alignItems: 'center'}}
-                    height={100}
-                    width={100}
+                    height={150}
+                    width={150}
                     src={item.img.src}
                   />
                 </Link>

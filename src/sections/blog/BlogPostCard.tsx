@@ -126,9 +126,23 @@ export function PostContent({ title, comment, like, createdAt, index }: PostCont
       </Typography>
 
       {/* <Link component={NextLink} href={linkTo} color="inherit"> */}
-      <TextMaxLine variant={isDesktop && latestPostLarge ? 'h5' : 'subtitle2'} line={2} persistent>
+      {/* <TextMaxLine variant={isDesktop && latestPostLarge ? 'h5' : 'subtitle2'} line={2} persistent>
+        {title}
+      </TextMaxLine> */}
+      <TextMaxLine
+        variant="h6"
+        sx={{
+          fontSize: {
+            xs: '1rem', // 16px
+            md: '1.125rem', // 18px
+          },
+          fontWeight: 600,
+        }}
+        line={2}
+      >
         {title}
       </TextMaxLine>
+
       {/* </Link> */}
 
       {/* <Stack

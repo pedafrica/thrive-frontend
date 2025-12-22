@@ -88,7 +88,7 @@ export default function UserProfilePage() {
                         endIcon={<Iconify icon="material-symbols:content-copy-outline-rounded" />}
                         variant="outlined"
                       >
-                        THRIVE - B14, OcreanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.
+                        THRIVE - B14, OceanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos
                       </Button>
                     </CopyToClipboard>
                   </Grid>
