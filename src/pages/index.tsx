@@ -10,7 +10,6 @@ import Announcement from 'src/sections/home/Announcement';
 import LandingScreen from 'src/sections/home/LandingScreen';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ads, ads_mobile } from 'src/assets/images';
 import MainLayout from '../layouts/main';
 import { ad1, ad2, ad3, ad4, ad5 } from 'src/assets/images';
 import Carousel, { CarouselDots } from 'src/components/carousel';
