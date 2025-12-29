@@ -53,7 +53,7 @@ const LINKS = [
       // { name: '+2349066189699', href: 'tel:+2349066189699' },
       { name: '+2349067325337', href: 'tel:+2349067325337' },
       {
-        name: 'THRIVE - B14, OceanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos.',
+        name: 'THRIVE - B14, OceanCrest Haven, 22-23 Akiogun Road, Oniru Estate, Victoria Island, Lagos.',
         href: PATH_PAGE.faqs,
       },
     ],

@@ -13,12 +13,15 @@ import { useState } from 'react';
 // import { useSnackbar } from 'notistack';
 import { Tour } from '@mui/icons-material';
 import TourVideo from 'src/components/TourVideo';
+import VideoModal from 'src/components/VideoModal';
 import Image from '../../components/image';
 
 const LandingScreen = () => {
   const theme = useTheme();
   // const { enqueueSnackbar } = useSnackbar();
   const [watch, setWatch] = useState(false);
+  const [showExplainerVideo, setShowExplainerVideo] = useState(false);
+  const explainerVideoUrl = 'https://res.cloudinary.com/dnoeykhuv/video/upload/v1767034401/thrive/Thrive_Explainer_Video_viq9hx.mp4';
 
   const carouselSettings = {
     speed: 1500,
@@ -89,6 +92,17 @@ const LandingScreen = () => {
               Take A Tour
             </Button>
           </Stack>
+          <Stack direction="row" spacing={1}>
+            <Button
+              sx={{ width: '321px' }}
+              size="large"
+              startIcon={<Iconify icon="mdi:play-circle" />}
+              variant="outlined"
+              onClick={() => setShowExplainerVideo(true)}
+            >
+              See How It Works
+            </Button>
+          </Stack>
           {/* <Box>
             <Typography variant="h6">Registered User</Typography>
             <Stack direction="row" spacing={1} mt={1}>
@@ -124,6 +138,11 @@ const LandingScreen = () => {
         </Carousel>
       </Grid>
       <TourVideo open={watch} onClose={() => setWatch(false)} />
+      <VideoModal
+        open={showExplainerVideo}
+        onClose={() => setShowExplainerVideo(false)}
+        videoUrl={explainerVideoUrl}
+      />
     </Grid>
   );
 };

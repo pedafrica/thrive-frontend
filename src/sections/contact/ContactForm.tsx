@@ -117,7 +117,7 @@ export default function ContactForm() {
             +2349067325337
           </Typography>
           <Typography color="inherit" variant="body2">
-            THRIVE - B14, OceanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos
+            THRIVE - B14, OceanCrest Haven, 22-23 Akiogun Road, Oniru Estate, Victoria Island, Lagos
           </Typography>
         </Stack>
       </Stack>

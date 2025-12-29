@@ -42,7 +42,7 @@ export default function HomePage() {
               {
                 latlng: [6.4245331402598085, 3.4537281017776857],
                 address:
-                  ' THRIVE - B14, OceanCrest Haven, 2224 Akiogun Road, Oniru Estate, Victoria Island, Lagos',
+                  ' THRIVE - B14, OceanCrest Haven, 22-23 Akiogun Road, Oniru Estate, Victoria Island, Lagos',
                 phoneNumber: '+2349067325337',
               },
             ]}
