@@ -22,6 +22,7 @@ const endpoints = {
   countUsers: '/members/count',
 
   sendMessage: '/guest/send',
+  submitEnquiry: '/enquiries',
 
   media: '/business-media',
   mediaCats: '/business-media/categories',
