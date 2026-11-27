@@ -62,7 +62,7 @@ export default function HomePage() {
                   </Typography>
                   <Typography component="div" dangerouslySetInnerHTML={{ __html: _.text }} />
                   <Button
-                    href="/register"
+                    href={_.href || '/register'}
                     size="large"
                     color="inherit"
                     variant="outlined"
