@@ -1,7 +1,5 @@
 // routes
 import { PATH_PAGE } from '../../../routes/paths';
-// config
-// components
 
 // ----------------------------------------------------------------------
 
@@ -14,10 +12,6 @@ const navConfig = [
     title: 'About',
     path: PATH_PAGE.about,
   },
-  // {
-  //   title: 'THRIVE Modules',
-  //   path: PATH_PAGE.thriveModules,
-  // },
   {
     title: 'THRIVE Space',
     path: PATH_PAGE.ecosystem,
@@ -26,10 +20,12 @@ const navConfig = [
         subheader: 'Other',
         items: [
           { title: 'Entrepreneurship Space', path: PATH_PAGE.ecosystem },
-          // { title: 'THRIVE TFC', path: PATH_PAGE.thriveTfc },
-          // { title: 'THRIVE Consortium', path: PATH_PAGE.thriveConsortiums },
           { title: 'Announcements', path: PATH_PAGE.announcement },
           { title: 'Marketplace', path: PATH_PAGE.marketplace },
+          {
+            title: 'ACCI',
+            path: 'https://acci.thrivebiz.africa',
+          },
         ],
       },
     ],
@@ -37,6 +33,25 @@ const navConfig = [
   {
     title: 'Services',
     path: PATH_PAGE.services,
+    children: [
+      {
+        subheader: 'Business Services',
+        items: [
+          {
+            title: 'Business Formalisation',
+            path: '/business-formalisation',
+          },
+          {
+            title: 'Business Legal Support',
+            path: '/business-legal-support',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: 'Partner With Us',
+    path: '/partner-with-us',
   },
   {
     title: 'Contact',
