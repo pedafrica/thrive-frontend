@@ -4,7 +4,7 @@ import { useTheme } from '@mui/material/styles';
 // hooks
 import { LogoFull } from 'src/components/logo/Logo';
 import { useAuthContext } from 'src/auth/useAuthContext';
-import { SupervisedUserCircle } from '@mui/icons-material';
+import SupervisedUserCircle from '@mui/icons-material/SupervisedUserCircle';
 import Link from 'next/link';
 import useOffSetTop from '../../hooks/useOffSetTop';
 import useResponsive from '../../hooks/useResponsive';

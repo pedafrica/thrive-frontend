@@ -54,6 +54,18 @@ const services = [
     icon: 'healthicons:health-data-sync',
     text: '<p>Subscribed users will have access to the contact and web link information of health and wellness providers and to relevant content as they are curated and published on the portal. </p>',
   },
+   {
+    title: 'Business Formalisation',
+    icon: 'mdi:office-building-check-outline',
+    text: '<p>Get support with formalising your business, including CAC registration assistance, business structure guidance, company incorporation support and post-registration documentation.</p>',
+    href: '/business-formalisation',
+  },
+  {
+    title: 'Business Legal Support',
+    icon: 'mdi:scale-balance',
+    text: '<p>Access business-focused legal guidance, contract and agreement support, compliance guidance, legal documentation assistance and referrals to qualified legal practitioners.</p>',
+    href: '/business-legal-support',
+  }, 
 ];
 
 export default services;

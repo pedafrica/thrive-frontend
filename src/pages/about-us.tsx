@@ -1,7 +1,7 @@
 // @mui
 import { Box, Card, CardContent, Grid, Typography, styled } from '@mui/material';
 // layouts
-import { BoltSharp } from '@mui/icons-material';
+import BoltSharp from '@mui/icons-material/BoltSharp';
 import { Container, Stack } from '@mui/system';
 import { logoIconLg } from 'src/assets/images';
 import Iconify from 'src/components/iconify/Iconify';

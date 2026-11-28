@@ -1,4 +1,6 @@
-import { Call, Email, WhatsApp } from '@mui/icons-material';
+import Call from '@mui/icons-material/Call';
+import Email from '@mui/icons-material/Email';
+import WhatsApp from '@mui/icons-material/WhatsApp';
 import { Button, Grid } from '@mui/material';
 import { Box, Container, Stack } from '@mui/system';
 // import { GetServerSideProps, InferGetServerSidePropsType } from 'next';
@@ -13,6 +15,7 @@ import { useRouter } from 'next/router';
 import React, { useEffect, useState } from 'react';
 import LoadingScreen from 'src/components/loading-screen';
 import Page404 from './404';
+
 
 // export const getServerSideProps: GetServerSideProps<{
 //   business: IUserBusiness | null;
@@ -148,7 +151,7 @@ const Page = () => {
     <>
       <Head>
         <title> {business?.name} | THRIVE</title>
-        
+
       </Head>
 
       <Box

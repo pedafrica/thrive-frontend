@@ -16,7 +16,7 @@ import { creator } from 'src/actions';
 // utils
 // assets
 // components
-import { SendSharp } from '@mui/icons-material';
+import SendSharp from '@mui/icons-material/SendSharp';
 import { useAuthContext } from 'src/auth/useAuthContext';
 import { MotionViewport, varFade } from '../../components/animate';
 import FormProvider, { RHFTextField } from '../../components/hook-form';

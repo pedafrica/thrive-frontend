@@ -2,7 +2,7 @@
 import { Box, Breadcrumbs, Button, Link, Stack, Typography } from '@mui/material';
 //
 import { yupResolver } from '@hookform/resolvers/yup';
-import { Add } from '@mui/icons-material';
+import Add from '@mui/icons-material/Add';
 import { LoadingButton } from '@mui/lab';
 import { useSnackbar } from 'notistack';
 import { useState } from 'react';

@@ -1,5 +1,6 @@
 // @mui
-import { Call, Visibility } from '@mui/icons-material';
+import Call from '@mui/icons-material/Call';
+import Visibility from '@mui/icons-material/Visibility';
 import { Avatar, Box, Button, Card, Stack, Typography } from '@mui/material';
 import { alpha, styled } from '@mui/material/styles';
 import Link from 'next/link';
