@@ -1,6 +1,6 @@
 import { Dialog, DialogContent, IconButton, useMediaQuery, Box } from '@mui/material';
 import { useTheme } from '@mui/material/styles';
-import { Close as CloseIcon } from '@mui/icons-material';
+import CloseIcon from '@mui/icons-material/Close';
 import React, { useRef, useEffect } from 'react';
 
 interface VideoModalProps {
@@ -31,7 +31,7 @@ const VideoModal = ({
         videoRef.current.muted = true; // improves autoplay reliability on mobile
         const playPromise = videoRef.current.play();
         if (playPromise && typeof playPromise.then === 'function') {
-          playPromise.catch(() => {});
+          playPromise.catch(() => { });
         }
       } catch (e) {
         // ignore
@@ -49,10 +49,10 @@ const VideoModal = ({
   }, [open]);
 
   return (
-    <Dialog 
-      fullScreen={fullScreen} 
-      open={open} 
-      onClose={onClose} 
+    <Dialog
+      fullScreen={fullScreen}
+      open={open}
+      onClose={onClose}
       maxWidth="lg"
       PaperProps={{
         sx: {
@@ -82,7 +82,7 @@ const VideoModal = ({
         <video
           ref={videoRef}
           playsInline
-        //   muted
+          //   muted
           controls
           autoPlay
           style={{

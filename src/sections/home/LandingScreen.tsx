@@ -11,7 +11,7 @@ import { PATH_AUTH } from 'src/routes/paths';
 import { useState } from 'react';
 // import { loader } from 'src/actions';
 // import { useSnackbar } from 'notistack';
-import { Tour } from '@mui/icons-material';
+import Tour from '@mui/icons-material/Tour';
 import TourVideo from 'src/components/TourVideo';
 import VideoModal from 'src/components/VideoModal';
 import Image from '../../components/image';

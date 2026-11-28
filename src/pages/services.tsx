@@ -4,7 +4,7 @@ import { Box, Button, Grid, Paper, Typography } from '@mui/material';
 import { Container, Stack } from '@mui/system';
 import Iconify from 'src/components/iconify/Iconify';
 import services from 'src/constants/services';
-import { ArrowRight } from '@mui/icons-material';
+import ArrowRight from '@mui/icons-material/ArrowRight';
 import MainLayout from '../layouts/main';
 // components
 

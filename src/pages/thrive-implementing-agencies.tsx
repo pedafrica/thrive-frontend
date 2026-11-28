@@ -1,7 +1,7 @@
 // @mui
 import { Box, Button, Paper, Typography } from '@mui/material';
 // layouts
-import { ArrowRight } from '@mui/icons-material';
+import ArrowRight from '@mui/icons-material/ArrowRight';
 import { Container, Stack } from '@mui/system';
 import Image from 'src/components/image/Image';
 import { consortiums, enterpriseHub } from 'src/constants/consortiums';

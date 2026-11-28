@@ -1,16 +1,19 @@
 module.exports = {
   swcMinify: false,
   trailingSlash: true,
+
+  experimental: {
+    cpus: 1,
+  },
+
   eslint: {
     ignoreDuringBuilds: true,
   },
+
   env: {
-    // HOST
     HOST_API_KEY: process.env.NEXT_PUBLIC_API,
-    // MAPBOX
     MAPBOX_API:
       'pk.eyJ1IjoiaWNzc3Rocml2ZTAxIiwiYSI6ImNsaHo3dnE2eDFiNWUzY213NnB6d2Z3Y2YifQ.iv-Oay5yXkitnE6OVM5Slw',
-    // FIREBASE
     FIREBASE_API_KEY: '',
     FIREBASE_AUTH_DOMAIN: '',
     FIREBASE_PROJECT_ID: '',
@@ -18,10 +21,8 @@ module.exports = {
     FIREBASE_MESSAGING_SENDER_ID: '',
     FIREBASE_APPID: '',
     FIREBASE_MEASUREMENT_ID: '',
-    // AWS COGNITO
     AWS_COGNITO_USER_POOL_ID: '',
     AWS_COGNITO_CLIENT_ID: '',
-    // AUTH0
     AUTH0_DOMAIN: '',
     AUTH0_CLIENT_ID: '',
   },
