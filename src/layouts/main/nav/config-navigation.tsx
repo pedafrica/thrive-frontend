@@ -23,7 +23,7 @@ const navConfig = [
           { title: 'Announcements', path: PATH_PAGE.announcement },
           { title: 'Marketplace', path: PATH_PAGE.marketplace },
           {
-            title: 'ACCI',
+            title: 'ACCI Signage Booking',
             path: 'https://acci.thrivebiz.africa',
           },
         ],
@@ -38,11 +38,11 @@ const navConfig = [
         subheader: 'Business Services',
         items: [
           {
-            title: 'Business Formalisation',
+            title: 'Business Registration',
             path: '/business-formalisation',
           },
           {
-            title: 'Business Legal Support',
+            title: 'Legal Support',
             path: '/business-legal-support',
           },
         ],

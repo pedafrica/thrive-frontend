@@ -31,7 +31,7 @@ export default function NavList({ item }: NavListProps) {
       <NavItem
         item={item}
         open={open}
-        onClick={() => setOpen(!open)}
+        onToggle={() => setOpen(!open)}
         active={pathname === path}
         isExternalLink={isExternalLink}
       />

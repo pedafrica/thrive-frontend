@@ -3,7 +3,7 @@ import MainLayout from '../layouts/main';
 import LegalSupportEnquiryForm from 'src/sections/legal-support/LegalSupportEnquiryForm';
 
 BusinessLegalSupportPage.getLayout = (page: React.ReactElement) => (
-  <MainLayout metaTitle="Business Legal Support">{page}</MainLayout>
+  <MainLayout metaTitle="Legal Support">{page}</MainLayout>
 );
 
 export default function BusinessLegalSupportPage() {
@@ -11,7 +11,7 @@ export default function BusinessLegalSupportPage() {
     <Box sx={{ py: 8 }}>
       <Container maxWidth="md">
         <Typography variant="h3" gutterBottom>
-          Business Legal Support
+          Legal Support
         </Typography>
 
         <Typography color="text.secondary" sx={{ mb: 4 }}>

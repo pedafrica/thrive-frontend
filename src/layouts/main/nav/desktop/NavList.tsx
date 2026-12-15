@@ -1,4 +1,4 @@
-import { MouseEventHandler, useEffect, useState } from 'react';
+import { MouseEventHandler, useEffect, useRef, useState } from 'react';
 // next
 import { useRouter } from 'next/router';
 // @mui
@@ -25,11 +25,28 @@ export default function NavList({ item, isOffset }: NavListProps) {
 
   const [anchorEl, setAnchorEl] = useState<HTMLDivElement | null>(null);
 
+  const closeTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const cancelClose = () => {
+    if (closeTimeout.current) {
+      clearTimeout(closeTimeout.current);
+      closeTimeout.current = null;
+    }
+  };
+
   const handleOpen: MouseEventHandler<HTMLDivElement> = (event) => {
+    cancelClose();
     if (children) setAnchorEl(event.currentTarget);
   };
 
+  const handleDelayedClose = () => {
+    closeTimeout.current = setTimeout(() => {
+      setAnchorEl(null);
+    }, 200);
+  };
+
   const handleClose = () => {
+    cancelClose();
     setAnchorEl(null);
   };
 
@@ -52,7 +69,7 @@ export default function NavList({ item, isOffset }: NavListProps) {
         open={open}
         isExternalLink={isExternalLink}
         onMouseEnter={handleOpen}
-        // onMouseLeave={handleClose}
+        onMouseLeave={handleDelayedClose}
         aria-describedby={id}
       />
 
@@ -65,6 +82,12 @@ export default function NavList({ item, isOffset }: NavListProps) {
           anchorOrigin={{
             vertical: 'bottom',
             horizontal: 'left',
+          }}
+          sx={{ pointerEvents: 'none' }}
+          PaperProps={{
+            onMouseEnter: cancelClose,
+            onMouseLeave: handleDelayedClose,
+            sx: { pointerEvents: 'auto' },
           }}
         >
           {children.map((list) => (

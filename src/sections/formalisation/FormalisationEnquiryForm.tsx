@@ -129,11 +129,10 @@ export default function FormalisationEnquiryForm() {
   return (
     <FormProvider methods={methods} onSubmit={handleSubmit(onSubmit)}>
       <Stack spacing={3}>
-        <Typography variant="h4">Business Formalisation</Typography>
+        <Typography variant="h4">Business Registration</Typography>
 
         <Typography variant="body2" color="text.secondary">
-          Tell us about your business and the registration or formalisation
-          support you need.
+          Tell us about your business and the registration support you need.
         </Typography>
 
         <RHFTextField name="fullName" label="Full Name" />

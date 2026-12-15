@@ -29,6 +29,7 @@ export interface NavItemMobileProps extends ListItemButtonProps {
   active?: boolean;
   open?: boolean;
   isExternalLink?: boolean;
+  onToggle?: () => void;
 }
 
 export type NavProps = {

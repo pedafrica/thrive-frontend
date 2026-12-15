@@ -3,7 +3,7 @@ import MainLayout from '../layouts/main';
 import FormalisationEnquiryForm from 'src/sections/formalisation/FormalisationEnquiryForm';
 
 BusinessFormalisationPage.getLayout = (page: React.ReactElement) => (
-  <MainLayout metaTitle="Business Formalisation">{page}</MainLayout>
+  <MainLayout metaTitle="Business Registration">{page}</MainLayout>
 );
 
 export default function BusinessFormalisationPage() {
@@ -11,7 +11,7 @@ export default function BusinessFormalisationPage() {
     <Box sx={{ py: 8 }}>
       <Container maxWidth="md">
         <Typography variant="h3" gutterBottom>
-          Business Formalisation
+          Business Registration
         </Typography>
 
         <Typography color="text.secondary" sx={{ mb: 4 }}>

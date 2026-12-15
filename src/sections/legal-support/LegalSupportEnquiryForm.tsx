@@ -131,7 +131,7 @@ export default function LegalSupportEnquiryForm() {
   return (
     <FormProvider methods={methods} onSubmit={handleSubmit(onSubmit)}>
       <Stack spacing={3}>
-        <Typography variant="h4">Business Legal Support</Typography>
+        <Typography variant="h4">Legal Support</Typography>
 
         <Typography variant="body2" color="text.secondary">
           Tell us about your business and the legal support you are looking
@@ -227,7 +227,7 @@ export default function LegalSupportEnquiryForm() {
           variant="contained"
           loading={isSubmitting}
         >
-          Submit Legal Support Enquiry
+          Submit Enquiry
         </LoadingButton>
       </Stack>
     </FormProvider>
